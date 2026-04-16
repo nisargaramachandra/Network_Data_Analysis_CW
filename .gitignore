@@ -1,0 +1,19 @@
+# --- Python / Jupyter Notebooks ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Virtual Environments ---
+.venv/
+venv/
+
+# --- IDE Specific (VS Code / PyCharm) ---
+.vscode/
+.idea/
+.history/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
